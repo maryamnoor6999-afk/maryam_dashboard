@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Your Name</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Your Name</div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="skills.html" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="projects.html" class="nav-link active">Projects</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="projects-section">
+            <h1>My Projects</h1>
+            
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="ai">AI/ML</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Final Year Project -->
+                <div class="project-card" data-category="web ai">
+                    <h3 class="project-title">Smart Learning Platform</h3>
+                    <p class="project-description">An AI-powered learning platform that adapts to individual student learning patterns and provides personalized recommendations.</p>
+                    
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <strong>Technologies:</strong> React, Node.js, Python, TensorFlow, MongoDB
+                        </div>
+                        <div class="detail-item">
+                            <strong>Problem Statement:</strong> Traditional learning platforms offer one-size-fits-all content, failing to address individual learning needs and pace.
+                        </div>
+                        <div class="detail-item">
+                            <strong>Unique Proposition:</strong> Real-time adaptive learning algorithm that modifies content delivery based on student performance and engagement metrics.
+                        </div>
+                        <div class="detail-item">
+                            <strong>Competitors:</strong> Coursera, Udemy, Khan Academy - but none offer real-time personalization at this granular level.
+                        </div>
+                    </div>
+                    
+                    <div class="project-links">
+                        <a href="#" class="project-link">Live Demo</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Second Project -->
+                <div class="project-card" data-category="web mobile">
+                    <h3 class="project-title">EcoTrack Mobile App</h3>
+                    <p class="project-description">A mobile application that helps users track and reduce their carbon footprint through daily habit monitoring and eco-friendly challenges.</p>
+                    
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <strong>Technologies:</strong> React Native, Firebase, Express.js, Chart.js
+                        </div>
+                        <div class="detail-item">
+                            <strong>Problem Statement:</strong> Lack of user-friendly tools to measure and understand personal environmental impact in daily activities.
+                        </div>
+                        <div class="detail-item">
+                            <strong>Unique Proposition:</strong> Gamified approach to sustainability with community challenges and real-time impact visualization.
+                        </div>
+                        <div class="detail-item">
+                            <strong>Competitors:</strong> Existing carbon trackers are often complex and lack engaging user experiences.
+                        </div>
+                    </div>
+                    
+                    <div class="project-links">
+                        <a href="#" class="project-link">Live Demo</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
